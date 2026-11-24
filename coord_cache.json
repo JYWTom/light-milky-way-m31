@@ -1,0 +1,7 @@
+{
+ "_source": "NED ObjectLookup (ned.ipac.caltech.edu/srs/ObjectLookup), retrieved 2026-11-23; CDS Sesame (used by the original notebook via SkyCoord.from_name) was unreachable from this machine. Differences from SIMBAD are <~1 arcsec.",
+ "M31": [10.68479292, 41.269065],
+ "M33": [23.46204167, 30.66022222],
+ "LMC": [80.89416667, -69.75611111],
+ "SMC": [13.18666667, -72.82861111]
+}

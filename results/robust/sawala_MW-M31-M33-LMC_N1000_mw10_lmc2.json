@@ -1,0 +1,24 @@
+{
+ "galaxies": [
+  "MW",
+  "M31",
+  "M33",
+  "LMC"
+ ],
+ "N_s": 1000,
+ "clip_sigma": 2.0,
+ "df": "proportional",
+ "softening": 20,
+ "merger_threshold": 20,
+ "P_merge": 0.485,
+ "P_merge_binom_err": 0.01580427157448264,
+ "median_t_merge_Gyr": 7.751,
+ "overrides": {
+  "m_MW_mean": 100.0,
+  "m_MW_sigma": 1e-06,
+  "m_LMC_mean": 20.0
+ },
+ "preset": "sawala",
+ "runtime_s": 44.5,
+ "M_MW_fixed_1e11": 10.0
+}

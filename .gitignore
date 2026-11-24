@@ -1,0 +1,13 @@
+# upstream code is referenced, not vendored (see README)
+sawala_MW-M31/
+# scratch / private
+bench/
+bench.sh
+bench_log.txt
+prof_*.py
+prof_log.txt
+dbg_log.txt
+ANALYSIS_LOG.md
+__pycache__/
+*.pyc
+.DS_Store

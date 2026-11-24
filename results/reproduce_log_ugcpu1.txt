@@ -1,0 +1,16 @@
+ "P_merge": 0.4368,
+ "median_t_merge_Gyr": 6.62,
+ "runtime_s": 92.5
+ "P_merge": 0.6336,
+ "median_t_merge_Gyr": 6.7225,
+ "runtime_s": 120.5
+ "P_merge": 0.3716,
+ "median_t_merge_Gyr": 7.336,
+ "runtime_s": 112.2
+ "P_merge": 0.5348,
+ "median_t_merge_Gyr": 7.502,
+ "runtime_s": 143.4
+ "P_merge": 0.91,
+ "median_t_merge_Gyr": 6.53,
+ "runtime_s": 143.1
+DONE
