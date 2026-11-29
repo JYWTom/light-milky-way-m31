@@ -92,6 +92,8 @@ Linux server, with the package versions in `requirements.txt`.
 | MW+M31+M33+LMC (S25, N = 50,000) | "just over 50%" | 52.4 ± 0.2% |
 | MW+M31+M33+LMC (W26) | 90% | 91.0 ± 0.6% |
 
+The S25 values agree to within 0.5σ (binomial); the W26 value is 1.7σ above the published 90%, which is rounded.
+
 ## Merger bookkeeping (paper Appendix E)
 
 `calculate_mergers` in the original code records an MW–M31 merger when *either* galaxy ceases to exist, including
