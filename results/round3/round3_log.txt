@@ -1,0 +1,49 @@
+== --preset sawala --N 2500 --mw 2 --set pm_ra_cosdec_M31_mean=45.9 pm_ra_cosdec_M31_sigma=8.1 pm_dec_M31_mean=-20.5 pm_dec_M31_sigma=6.6 pm_ra_cosdec_M33_mean=30.6 pm_ra_cosdec_M33_sigma=5.7 pm_dec_M33_mean=19.0 pm_dec_M33_sigma=5.7 --tag _M31PM+M33PM 18:56:16
+ "P_merge": 0.3876,
+ "P_merge_tracked": 0.3836,
+ "runtime_s": 123.4,
+== --preset sawala --N 2500 --mw 4 --set pm_ra_cosdec_M31_mean=45.9 pm_ra_cosdec_M31_sigma=8.1 pm_dec_M31_mean=-20.5 pm_dec_M31_sigma=6.6 pm_ra_cosdec_M33_mean=30.6 pm_ra_cosdec_M33_sigma=5.7 pm_dec_M33_mean=19.0 pm_dec_M33_sigma=5.7 --tag _M31PM+M33PM 18:58:21
+ "P_merge": 0.6192,
+ "P_merge_tracked": 0.618,
+ "runtime_s": 123.4,
+== --preset sawala --N 2500 --mw 6 --set pm_ra_cosdec_M31_mean=45.9 pm_ra_cosdec_M31_sigma=8.1 pm_dec_M31_mean=-20.5 pm_dec_M31_sigma=6.6 pm_ra_cosdec_M33_mean=30.6 pm_ra_cosdec_M33_sigma=5.7 pm_dec_M33_mean=19.0 pm_dec_M33_sigma=5.7 --tag _M31PM+M33PM 19:00:26
+ "P_merge": 0.8564,
+ "P_merge_tracked": 0.8564,
+ "runtime_s": 110.4,
+== --preset sawala --N 2500 --mw 10 --set pm_ra_cosdec_M31_mean=45.9 pm_ra_cosdec_M31_sigma=8.1 pm_dec_M31_mean=-20.5 pm_dec_M31_sigma=6.6 pm_ra_cosdec_M33_mean=30.6 pm_ra_cosdec_M33_sigma=5.7 pm_dec_M33_mean=19.0 pm_dec_M33_sigma=5.7 --tag _M31PM+M33PM 19:02:19
+ "P_merge": 0.8776,
+ "P_merge_tracked": 0.8776,
+ "runtime_s": 101.5,
+== --preset sawala --N 2500 --mw 2 --set m_M33_mean=20 m_M33_sigma=6.667 --tag _m33-20 19:04:02
+ "P_merge": 0.2208,
+ "P_merge_tracked": 0.2204,
+ "runtime_s": 117.3,
+== --preset sawala --N 2500 --mw 2 --set m_M33_mean=43 m_M33_sigma=10 --tag _m33-43 19:06:01
+ "P_merge": 0.272,
+ "P_merge_tracked": 0.2696,
+ "runtime_s": 111.4,
+== --preset sawala --N 2500 --mw 2 --set c_MW_mean=20 m_M33_mean=20 m_M33_sigma=6.667 --tag _cMW-20_m33-20 19:07:54
+ "P_merge": 0.488,
+ "P_merge_tracked": 0.4868,
+ "runtime_s": 115.5,
+== --preset sawala --N 2500 --mw 2 --set c_MW_mean=20 m_M33_mean=43 m_M33_sigma=10 --tag _cMW-20_m33-43 19:09:51
+ "P_merge": 0.5688,
+ "P_merge_tracked": 0.5636,
+ "runtime_s": 109.6,
+== --preset wu --N 2500 --mw 2 --set m_M33_mean=20 m_M33_sigma=6.667 --tag _m33-20 19:11:43
+ "P_merge": 0.466,
+ "P_merge_tracked": 0.4648,
+ "runtime_s": 125.1,
+== --preset wu --N 2500 --mw 2 --set m_M33_mean=43 m_M33_sigma=10 --tag _m33-43 19:13:50
+ "P_merge": 0.222,
+ "P_merge_tracked": 0.2132,
+ "runtime_s": 122.1,
+== --preset wu --N 2500 --mw 2 --set c_MW_mean=20 m_M33_mean=20 m_M33_sigma=6.667 --tag _cMW-20_m33-20 19:15:54
+ "P_merge": 0.7696,
+ "P_merge_tracked": 0.7676,
+ "runtime_s": 121.4,
+== --preset wu --N 2500 --mw 2 --set c_MW_mean=20 m_M33_mean=43 m_M33_sigma=10 --tag _cMW-20_m33-43 19:17:57
+ "P_merge": 0.4592,
+ "P_merge_tracked": 0.4484,
+ "runtime_s": 120.2,
+DONE 19:19:59

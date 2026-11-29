@@ -1,0 +1,46 @@
+{
+ "galaxies": [
+  "MW",
+  "M31",
+  "M33",
+  "LMC"
+ ],
+ "N_s": 1000,
+ "clip_sigma": 2.0,
+ "df": "proportional",
+ "softening": 20,
+ "merger_threshold": 20,
+ "P_merge": 0.542,
+ "P_merge_binom_err": 0.015755506973753653,
+ "median_t_merge_Gyr": 7.6885,
+ "overrides": {
+  "c_M31_mean": 15.0,
+  "c_M31_sigma": 2.5,
+  "pm_ra_cosdec_M31_mean": 45.9,
+  "pm_ra_cosdec_M31_sigma": 8.1,
+  "pm_dec_M31_mean": -20.5,
+  "pm_dec_M31_sigma": 6.6,
+  "pm_ra_cosdec_M33_mean": 30.6,
+  "pm_ra_cosdec_M33_sigma": 5.7,
+  "pm_dec_M33_mean": 19.0,
+  "pm_dec_M33_sigma": 5.7,
+  "m_MW_mean": 30.0,
+  "m_MW_sigma": 1e-06,
+  "m_LMC_mean": 5.0,
+  "m_LMC_sigma": 1e-06
+ },
+ "t_end_Gyr": 10,
+ "P_merge_tracked": 0.54,
+ "frac_MW_absorbed_by_LMC_or_M33": 0.014,
+ "P_raw_by_horizon": {
+  "5": 0.061,
+  "10": 0.542
+ },
+ "P_tracked_by_horizon": {
+  "5": 0.054,
+  "10": 0.54
+ },
+ "preset": "wu",
+ "runtime_s": 56.2,
+ "M_MW_fixed_1e11": 3.0
+}

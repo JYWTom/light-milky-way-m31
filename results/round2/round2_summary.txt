@@ -1,0 +1,81 @@
+R1  20-Gyr runs: P(<10) grid raw | P(<10) raw, tracked | P(<14) | P(<20) | MW absorbed by M33/LMC (any time) | median t (tracked mergers)
+  sawala   10  0.548 | 0.548 0.548 (same=True) | 0.631 | 0.656 | M33 0.0000 LMC 0.0000 | 7.854
+  sawala    2  0.244 | 0.244 0.242 (same=True) | 0.490 | 0.608 | M33 0.0044 LMC 0.0000 | 10.669
+  sawala    3  0.326 | 0.326 0.326 (same=True) | 0.564 | 0.619 | M33 0.0012 LMC 0.0000 | 9.816
+  sawala    4  0.333 | 0.333 0.333 (same=True) | 0.525 | 0.563 | M33 0.0000 LMC 0.0000 | 9.469
+  sawala    6  0.292 | 0.292 0.292 (same=True) | 0.405 | 0.430 | M33 0.0000 LMC 0.0000 | 9.18
+  wu       10  0.916 | 0.916 0.916 (same=True) | 0.955 | 0.971 | M33 0.0000 LMC 0.0000 | 6.655
+  wu        2  0.358 | 0.358 0.354 (same=True) | 0.632 | 0.760 | M33 0.0276 LMC 0.0000 | 10.295
+  wu        3  0.491 | 0.491 0.486 (same=True) | 0.768 | 0.852 | M33 0.0168 LMC 0.0000 | 9.526
+  wu        4  0.582 | 0.582 0.581 (same=True) | 0.846 | 0.899 | M33 0.0060 LMC 0.0000 | 9.044
+  wu        6  0.838 | 0.838 0.838 (same=True) | 0.954 | 0.972 | M33 0.0000 LMC 0.0000 | 7.8500000000000005
+
+Artefact at 10 Gyr: raw P, tracked P, M33-absorption counted as merger by raw code, of which remnant merges with M31 < 10 Gyr
+  sawala   10 raw 0.5476 tracked 0.5476 absorbed 0.0000 (then merged 0.0000) | round-1 corrected 0.5476, flagged 0.0000 by absorber {}
+  sawala    2 raw 0.2436 tracked 0.2424 absorbed 0.0036 (then merged 0.0024) | round-1 corrected 0.2180, flagged 0.0256 by absorber {1: 63, 3: 1}
+  sawala    3 raw 0.3260 tracked 0.3256 absorbed 0.0012 (then merged 0.0008) | round-1 corrected 0.3260, flagged 0.0000 by absorber {}
+  sawala    4 raw 0.3332 tracked 0.3332 absorbed 0.0000 (then merged 0.0000) | round-1 corrected 0.3332, flagged 0.0000 by absorber {}
+  sawala    6 raw 0.2924 tracked 0.2924 absorbed 0.0000 (then merged 0.0000) | round-1 corrected 0.2924, flagged 0.0000 by absorber {}
+  wu       10 raw 0.9164 tracked 0.9164 absorbed 0.0000 (then merged 0.0000) | round-1 corrected 0.9164, flagged 0.0000 by absorber {}
+  wu        2 raw 0.3584 tracked 0.3540 absorbed 0.0208 (then merged 0.0164) | round-1 corrected 0.3260, flagged 0.0324 by absorber {1: 72, 3: 9}
+  wu        3 raw 0.4908 tracked 0.4856 absorbed 0.0148 (then merged 0.0096) | round-1 corrected 0.4908, flagged 0.0000 by absorber {}
+  wu        4 raw 0.5824 tracked 0.5812 absorbed 0.0052 (then merged 0.0040) | round-1 corrected 0.5824, flagged 0.0000 by absorber {}
+  wu        6 raw 0.8380 tracked 0.8380 absorbed 0.0000 (then merged 0.0000) | round-1 corrected 0.8380, flagged 0.0000 by absorber {}
+
+R2  M33 = 1.0 +/- 0.33 e11 vs fiducial 3 +/- 1
+  sawala   10 _m33-10        P = 0.436 +/- 0.010   (baseline 0.548)
+  sawala    2 _m33-10        P = 0.193 +/- 0.008   (baseline 0.242)
+  sawala    4 _m33-10        P = 0.271 +/- 0.009   (baseline 0.333)
+  sawala    6 _m33-10        P = 0.222 +/- 0.008   (baseline 0.292)
+  wu       10 _m33-10        P = 0.917 +/- 0.006   (baseline 0.916)
+  wu        2 _m33-10        P = 0.554 +/- 0.010   (baseline 0.354)
+  wu        4 _m33-10        P = 0.746 +/- 0.009   (baseline 0.581)
+  wu        6 _m33-10        P = 0.848 +/- 0.007   (baseline 0.838)
+
+R5  compact light MW (M_MW = 2e11), c_MW = 15/20/30 vs 10
+  sawala   10 _cMW-20        P = 0.630 +/- 0.010   (baseline 0.548)
+  sawala    2 _cMW-15        P = 0.470 +/- 0.010   (baseline 0.242)
+  sawala    2 _cMW-20        P = 0.525 +/- 0.010   (baseline 0.242)
+  sawala    2 _cMW-20_m33-10 P = 0.444 +/- 0.010   (baseline 0.242)
+  sawala    2 _cMW-30        P = 0.554 +/- 0.010   (baseline 0.242)
+  sawala    4 _cMW-20        P = 0.544 +/- 0.010   (baseline 0.333)
+  sawala    6 _cMW-20        P = 0.418 +/- 0.010   (baseline 0.292)
+  wu       10 _cMW-20        P = 0.986 +/- 0.002   (baseline 0.916)
+  wu        2 _cMW-15        P = 0.586 +/- 0.010   (baseline 0.354)
+  wu        2 _cMW-20        P = 0.638 +/- 0.010   (baseline 0.354)
+  wu        2 _cMW-20_m33-10 P = 0.861 +/- 0.007   (baseline 0.354)
+  wu        2 _cMW-30        P = 0.670 +/- 0.009   (baseline 0.354)
+  wu        4 _cMW-20        P = 0.818 +/- 0.008   (baseline 0.581)
+  wu        6 _cMW-20        P = 0.952 +/- 0.004   (baseline 0.838)
+
+R4  S25 inputs with one W26 input (baseline = S25)
+  sawala   10 _onlyM31PM     P = 0.892 +/- 0.006   (baseline 0.548)
+  sawala   10 _onlyM33PM     P = 0.519 +/- 0.010   (baseline 0.548)
+  sawala   10 _onlycM31      P = 0.515 +/- 0.010   (baseline 0.548)
+  sawala    2 _onlyM31PM     P = 0.602 +/- 0.010   (baseline 0.242)
+  sawala    2 _onlyM33PM     P = 0.275 +/- 0.009   (baseline 0.242)
+  sawala    2 _onlycM31      P = 0.205 +/- 0.008   (baseline 0.242)
+  sawala    4 _onlyM31PM     P = 0.738 +/- 0.009   (baseline 0.333)
+  sawala    4 _onlyM33PM     P = 0.331 +/- 0.009   (baseline 0.333)
+  sawala    4 _onlycM31      P = 0.284 +/- 0.009   (baseline 0.333)
+  sawala    6 _onlyM31PM     P = 0.822 +/- 0.008   (baseline 0.292)
+  sawala    6 _onlyM33PM     P = 0.337 +/- 0.009   (baseline 0.292)
+  sawala    6 _onlycM31      P = 0.254 +/- 0.009   (baseline 0.292)
+      W26 baseline at 2: 0.354
+      W26 baseline at 4: 0.581
+      W26 baseline at 6: 0.838
+      W26 baseline at 10: 0.916
+
+R2b c-M concentration (tracked), baseline = fixed c = 10
+  sawala    2 _cDJ19         P = 0.240 +/- 0.009   (baseline 0.242)
+  sawala    4 _cDJ19         P = 0.286 +/- 0.009   (baseline 0.333)
+  wu        2 _cDJ19         P = 0.350 +/- 0.010   (baseline 0.354)
+  wu        4 _cDJ19         P = 0.522 +/- 0.010   (baseline 0.581)
+
+LMC plane at stream-based masses (1.0-1.9 e11): P per cell
+  sawala 2: 1.0: 0.283  1.25: 0.283  1.5: 0.270  1.75: 0.237  1.9: 0.203  2.0: 0.184
+  sawala 3: 1.0: 0.407  1.25: 0.392  1.5: 0.344  1.75: 0.286  1.9: 0.245  2.0: 0.219
+  sawala 4: 1.0: 0.483  1.25: 0.429  1.5: 0.350  1.75: 0.256  1.9: 0.190  2.0: 0.153
+  wu     2: 1.0: 0.409  1.25: 0.411  1.5: 0.376  1.75: 0.326  1.9: 0.291  2.0: 0.269
+  wu     3: 1.0: 0.570  1.25: 0.557  1.5: 0.517  1.75: 0.467  1.9: 0.418  2.0: 0.381
+  wu     4: 1.0: 0.688  1.25: 0.673  1.5: 0.640  1.75: 0.557  1.9: 0.490  2.0: 0.431

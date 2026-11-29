@@ -1,0 +1,16 @@
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)
+$VENV/lib/python3.12/site-packages/colossus/halo/mass_so.py:230: RuntimeWarning: invalid value encountered in scalar power
+  R = (M * 3.0 / 4.0 / np.pi / rho)**(1.0 / 3.0)

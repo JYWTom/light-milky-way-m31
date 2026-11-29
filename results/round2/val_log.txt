@@ -1,0 +1,47 @@
+<Galactocentric Frame (galcen_coord=<ICRS Coordinate: (ra, dec) in deg
+    (266.4051, -28.936175)>, galcen_distance=8.122 kpc, galcen_v_sun=(12.9, 245.6, 7.78) km / s, z_sun=20.8 pc, roll=0.0 deg)>
+{'galcen_coord': 'https://ui.adsabs.harvard.edu/abs/2004ApJ...616..872R', 'galcen_distance': 'https://ui.adsabs.harvard.edu/abs/2018A%26A...615L..15G', 'galcen_v_sun': ['https://ui.adsabs.harvard.edu/abs/2018RNAAS...2..210D', 'https://ui.adsabs.harvard.edu/abs/2018A%26A...615L..15G', 'https://ui.adsabs.harvard.edu/abs/2004ApJ...616..872R'], 'z_sun': 'https://ui.adsabs.harvard.edu/abs/2019MNRAS.482.1417B', 'roll': None}
+{
+ "galaxies": [
+  "MW",
+  "M31",
+  "M33",
+  "LMC"
+ ],
+ "N_s": 2500,
+ "clip_sigma": 2.0,
+ "df": "proportional",
+ "softening": 20,
+ "merger_threshold": 20,
+ "P_merge": 0.3584,
+ "P_merge_binom_err": 0.009590608739803747,
+ "median_t_merge_Gyr": 8.0875,
+ "overrides": {
+  "c_M31_mean": 15.0,
+  "c_M31_sigma": 2.5,
+  "pm_ra_cosdec_M31_mean": 45.9,
+  "pm_ra_cosdec_M31_sigma": 8.1,
+  "pm_dec_M31_mean": -20.5,
+  "pm_dec_M31_sigma": 6.6,
+  "pm_ra_cosdec_M33_mean": 30.6,
+  "pm_ra_cosdec_M33_sigma": 5.7,
+  "pm_dec_M33_mean": 19.0,
+  "pm_dec_M33_sigma": 5.7,
+  "m_MW_mean": 20.0,
+  "m_MW_sigma": 1e-06
+ },
+ "t_end_Gyr": 10,
+ "P_merge_tracked": 0.354,
+ "frac_MW_absorbed_by_LMC_or_M33": 0.0208,
+ "P_raw_by_horizon": {
+  "5": 0.0108,
+  "10": 0.3584
+ },
+ "P_tracked_by_horizon": {
+  "5": 0.0076,
+  "10": 0.354
+ },
+ "preset": "wu",
+ "runtime_s": 123.0,
+ "M_MW_fixed_1e11": 2.0
+}

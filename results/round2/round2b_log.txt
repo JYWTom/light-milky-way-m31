@@ -1,0 +1,17 @@
+== sawala M_MW=2e11 c_MW=9.96 15:10:06
+ "P_merge": 0.2416,
+ "P_merge_tracked": 0.2404,
+ "runtime_s": 224.1,
+== sawala M_MW=4e11 c_MW=9.25 15:13:54
+ "P_merge": 0.2856,
+ "P_merge_tracked": 0.2856,
+ "runtime_s": 239.1,
+== wu M_MW=2e11 c_MW=9.96 15:17:55
+ "P_merge": 0.3548,
+ "P_merge_tracked": 0.3504,
+ "runtime_s": 253.3,
+== wu M_MW=4e11 c_MW=9.25 15:22:12
+ "P_merge": 0.5236,
+ "P_merge_tracked": 0.5224,
+ "runtime_s": 244.0,
+DONE 15:26:19

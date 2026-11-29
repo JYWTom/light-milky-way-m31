@@ -1,0 +1,17 @@
+{
+ "preset": "sawala",
+ "M_MW_1e11": 4.0,
+ "M_M31_1e10": 100.0,
+ "N": 1000,
+ "P_merge": 0.246,
+ "median_r_peri": 230.62146234021964,
+ "median_v_peri": 213.5506762412888,
+ "median_E0": 1486.662094348008,
+ "median_W_peri": -5584.878419278863,
+ "median_W_tot": -7442.147531379842,
+ "frac_bound_initially": 0.22,
+ "frac_bound_after_peri": 0.708,
+ "frac_in_r200": 0.472,
+ "runtime_s": 57.5,
+ "P_merge_timing_grid": 0.246
+}

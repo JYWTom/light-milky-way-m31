@@ -1,12 +1,14 @@
 # upstream code is referenced, not vendored (see README)
 sawala_MW-M31/
-# scratch / private
+# local environment and scratch
+venv/
 bench/
 bench.sh
 bench_log.txt
 prof_*.py
 prof_log.txt
 dbg_log.txt
+# private working log
 ANALYSIS_LOG.md
 __pycache__/
 *.pyc

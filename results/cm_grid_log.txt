@@ -1,0 +1,25 @@
+== sawala M_MW=2e11 c_MW=9.96 14:08:52
+ "P_merge": 0.2416,
+ "runtime_s": 115.0,
+== sawala M_MW=4e11 c_MW=9.25 14:10:49
+ "P_merge": 0.2856,
+ "runtime_s": 116.6,
+== sawala M_MW=6e11 c_MW=8.85 14:12:47
+ "P_merge": 0.2348,
+ "runtime_s": 104.9,
+== sawala M_MW=10e11 c_MW=8.35 14:14:34
+ "P_merge": 0.4164,
+ "runtime_s": 98.4,
+== wu M_MW=2e11 c_MW=9.96 14:16:14
+ "P_merge": 0.3548,
+ "runtime_s": 123.4,
+== wu M_MW=4e11 c_MW=9.25 14:18:19
+ "P_merge": 0.5236,
+ "runtime_s": 123.2,
+== wu M_MW=6e11 c_MW=8.85 14:20:24
+ "P_merge": 0.74,
+ "runtime_s": 112.0,
+== wu M_MW=10e11 c_MW=8.35 14:22:18
+ "P_merge": 0.7936,
+ "runtime_s": 102.0,
+DONE 14:24:02

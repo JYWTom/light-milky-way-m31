@@ -1,0 +1,7 @@
+# Versions used for the runs in results/ (Python 3.12)
+numpy==2.5.5
+scipy==1.18.1
+astropy==8.0.3
+colossus==1.4.0
+tqdm==4.70.1
+matplotlib==3.11.2

@@ -1,0 +1,17 @@
+{
+ "preset": "wu",
+ "M_MW_1e11": 4.0,
+ "M_M31_1e10": 200.0,
+ "N": 1000,
+ "P_merge": 0.799,
+ "median_r_peri": 37.897233445997585,
+ "median_v_peri": 658.6539767030653,
+ "median_E0": -6256.462688358026,
+ "median_W_peri": -15785.217455308053,
+ "median_W_tot": -55852.28624821118,
+ "frac_bound_initially": 1.0,
+ "frac_bound_after_peri": 1.0,
+ "frac_in_r200": 0.996,
+ "runtime_s": 60.2,
+ "P_merge_timing_grid": 0.799
+}
