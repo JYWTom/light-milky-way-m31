@@ -15,7 +15,7 @@ halo masses of 2–14 × 10¹¹ M☉, for two sets of M31 proper motions:
 * **W26**: the systematics-corrected motions of Wu et al. (2026, *ApJL* 1001, L19).
 
 **Main result.** For NFW haloes with the standard concentration, the probability of a merger within 10 Gyr falls
-from 0.92 (W26) and 0.55 (S25) at 10¹² M☉ to 0.35 and 0.24 at 2 × 10¹¹ M☉; the merger is delayed rather than avoided
+from 0.92 (W26) and 0.55 (S25) at 10¹² M☉ to 0.35 and 0.24 at 2 × 10¹¹ M☉ with the fiducial M31 and M33 (0.47 and 0.28 with the 2.6 × 10¹² M☉ M31 and M33 at its rotation-curve mass, below); the merger is delayed rather than avoided
 (0.76 and 0.61 within 20 Gyr). A light MW merges promptly mainly when the M31–M33 pair's transverse velocity is small,
 so M33's proper motion and mass matter (`analysis/m33_interaction.py`). For the light MW closest to the data (c = 15–30,
 M33 at its rotation-curve mass expressed as M200c), the 10-Gyr probability is 0.50–0.57 (S25) and 0.49–0.59 (W26) with
