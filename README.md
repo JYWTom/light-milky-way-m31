@@ -27,7 +27,7 @@ model/         the orbit model and the wrapper that runs it
 experiments/   shell scripts that produce every run in results/ (run from anywhere; they cd to the root)
 analysis/      summaries, diagnostics and auxiliary calculations on the saved runs
 checks/        consistency checks and the author's independent checks of key numbers
-figures/       plotting scripts and the paper figures (PDF, PNG)
+figures/       plotting scripts and the paper figures (PDF, PNG; file numbers follow the order they were made, see below)
 results/       every run: a .json summary and a .npz of per-sample masses and merger times
 ```
 
@@ -46,10 +46,10 @@ results/       every run: a .json summary and a .npz of per-sample masses and me
 |---|---|---|---|
 | Table 2: reproduction of S25 and W26 | `reproduce.sh` | `results/*.json` (top level) | — |
 | App. A: S25 Fig. 6 rebinning check | (50,000-sample fiducial run) | `results/sawala_MW-M31-M33-LMC_N50000.*` | `analysis/fig6_binning.py` |
-| Fig. 1: P_merge vs MW mass | `grid.sh`; 20 Gyr: `round2.sh` (R1) | `results/grid/`, `results/round2/t20/` | `figures/plot_grid.py` |
-| Fig. 2: MW × LMC plane | `lmc_grid.sh`, `lmc_grid_missing.sh`, `round2.sh` (R3) | `results/lmc/`, `results/round2/lmc/` | `figures/plot_lmc.py` |
-| Fig. 3: MW × M31 plane, timing argument | `timing_grid.sh`, `round2.sh` (R7) | `results/timing/`, `results/round2/timing/` | `analysis/timing.py`, `figures/plot_timing.py` |
-| Fig. 4 (App. B): robustness | `robust.sh`, `cm_grid.sh`, `round2.sh` (R6), `round2b.sh` | `results/robust/`, `results/cm/`, `results/round2/{robust,cm}/` | `figures/plot_robust.py` |
+| Fig. 1 (`fig1_Pmerge_vs_MMW.pdf`): P_merge vs MW mass | `grid.sh`; 20 Gyr: `round2.sh` (R1) | `results/grid/`, `results/round2/t20/` | `figures/plot_grid.py` |
+| Fig. 2 (`fig4_mw_lmc_plane.pdf`): MW × LMC plane | `lmc_grid.sh`, `lmc_grid_missing.sh`, `round2.sh` (R3) | `results/lmc/`, `results/round2/lmc/` | `figures/plot_lmc.py` |
+| Fig. 3 (`fig3_timing_plane.pdf`): MW × M31 plane, timing argument | `timing_grid.sh`, `round2.sh` (R7) | `results/timing/`, `results/round2/timing/` | `analysis/timing.py`, `figures/plot_timing.py` |
+| Fig. 4 (`fig2_robustness.pdf`, App. B): robustness | `robust.sh`, `cm_grid.sh`, `round2.sh` (R6), `round2b.sh` | `results/robust/`, `results/cm/`, `results/round2/{robust,cm}/` | `figures/plot_robust.py` |
 | Table 4 (App. C): friction diagnostic | `diag_grid.sh` | `results/diag/` | `analysis/diag_friction.py`, `analysis/diag_summary.py` |
 | Table 5 (App. D): one input changed | `round2.sh` (R2, R4, R5), `round2c.sh`, `round3.sh` | `results/round2/`, `results/round3/` | `analysis/round2_summary.py` |
 | Table 5: most defensible scenario (M33 = 3.6 × 10¹¹, M200c) | `round5.sh` (c = 20), `round5b.sh` (c = 15, 30) | `results/round5/t20/` | `model/tracked.py` |

@@ -1,4 +1,4 @@
-# upstream code is referenced, not vendored (see README)
+# local clone of the upstream repository (model/sawala_core.py holds the functions used, copied verbatim)
 sawala_MW-M31/
 # local environment and scratch
 venv/

@@ -3,7 +3,7 @@
 It deliberately does NOT import tracked.py or read the JSON summary. It counts the merger records itself, so you can
 compare the count with the number printed in the paper.
 
-Default run: the "most defensible" scenario, S25 inputs, M_MW = 2e11, c_MW = 20, M33 = 4.3 +/- 1.0e11, integrated
+Default run: the superseded "most defensible" run with the unconverted M33 mass, S25 inputs, M_MW = 2e11, c_MW = 20, M33 = 4.3 +/- 1.0e11, integrated
 to 20 Gyr. Table 5 of the paper quotes P_merge within 10 / 20 Gyr = 0.564 / 0.722 for this run (the superseded M33 = 4.3 block).
 
 Usage (from the repository root):
@@ -19,7 +19,6 @@ import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root
 sys.path.insert(0, os.path.join(ROOT, 'model'))
 os.chdir(ROOT)                                                       # paths below are relative to the root
-import sys
 import numpy as np
 
 DEFAULT = 'results/round3/t20/sawala_MW-M31-M33-LMC_N2500_mw2_t20_cMW-20_m33-43.npz'
