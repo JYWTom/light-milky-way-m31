@@ -15,10 +15,12 @@ halo masses of 2–14 × 10¹¹ M☉, for two sets of M31 proper motions:
 * **W26**: the systematics-corrected motions of Wu et al. (2026, *ApJL* 1001, L19).
 
 **Main result.** For NFW haloes with the standard concentration, the probability of a merger within 10 Gyr falls
-from 0.55 (S25) and 0.92 (W26) at 10¹² M☉ to 0.24 and 0.35 at 2 × 10¹¹ M☉. The merger is delayed rather than
-avoided (0.61 and 0.76 within 20 Gyr). In the most defensible light-MW scenario (c = 15–30, M33 at its
-rotation-curve mass expressed as M200c), the 10-Gyr probability is 0.50–0.57 (S25) and 0.49–0.59 (W26): roughly even
-odds for both, within NFW models.
+from 0.92 (W26) and 0.55 (S25) at 10¹² M☉ to 0.35 and 0.24 at 2 × 10¹¹ M☉; the merger is delayed rather than avoided
+(0.76 and 0.61 within 20 Gyr). A light MW merges promptly mainly when the M31–M33 pair's transverse velocity is small,
+so M33's proper motion and mass matter (`analysis/m33_interaction.py`). For the light MW closest to the data (c = 15–30,
+M33 at its rotation-curve mass expressed as M200c), the 10-Gyr probability is 0.50–0.57 (S25) and 0.49–0.59 (W26) with
+the fiducial M31 (1.3 × 10¹² M☉), and 0.66–0.80 and 0.80–0.89 with the 2.6 × 10¹² M☉ M31 that the simulation-calibrated
+Local Group mass requires: roughly even or better odds, within NFW models.
 
 ## Repository layout
 
@@ -53,6 +55,8 @@ results/       every run: a .json summary and a .npz of per-sample masses and me
 | Table 4 (App. C): friction diagnostic | `diag_grid.sh` | `results/diag/` | `analysis/diag_friction.py`, `analysis/diag_summary.py` |
 | Table 5 (App. D): one input changed | `round2.sh` (R2, R4, R5), `round2c.sh`, `round3.sh` | `results/round2/`, `results/round3/` | `analysis/round2_summary.py` |
 | Table 5: most defensible scenario (M33 = 3.6 × 10¹¹, M200c) | `round5.sh` (c = 20), `round5b.sh` (c = 15, 30) | `results/round5/t20/` | `model/tracked.py` |
+| Table 5: most defensible scenario with M31 at the Local Group-consistent 2.6 × 10¹² M☉ (c = 10–30) | `round6.sh` | `results/round6/t20/` | `model/tracked.py` |
+| Table 6 (App. D): M31+M33 barycentre diagnostic (Sect. 4) | — (no integrations) | `results/round6/m33_interaction.json` | `analysis/m33_interaction.py` |
 | Table 5: same with M33 = 4.3 × 10¹¹ (superseded) | `round3b.sh` (c = 20), `round4.sh` (c = 15, 30) | `results/round3/t20/`, `results/round4/t20/` | `model/tracked.py` |
 | Sect. 3.5: compact MW, enclosed mass | — | `results/round2/compact_mw_enclosed_mass.json` | `analysis/mass_definition.py`, `checks/my_checks.py` |
 | Sect. 3.3: LMC fate in 20-Gyr runs | — | `results/round2/lmc_fate_t20.json` | `analysis/lmc_fate_t20.py` |

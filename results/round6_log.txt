@@ -1,0 +1,33 @@
+== sawala c_MW=10 19:45:02
+ "P_merge": 0.8408,
+ "P_merge_tracked": 0.8408,
+ "runtime_s": 440.5,
+== wu c_MW=10 19:52:26
+ "P_merge": 0.8964,
+ "P_merge_tracked": 0.896,
+ "runtime_s": 446.6,
+== sawala c_MW=15 19:59:56
+ "P_merge": 0.9036,
+ "P_merge_tracked": 0.9036,
+ "runtime_s": 366.3,
+== wu c_MW=15 20:06:06
+ "P_merge": 0.9484,
+ "P_merge_tracked": 0.948,
+ "runtime_s": 324.4,
+== sawala c_MW=20 20:11:33
+ "P_merge": 0.91,
+ "P_merge_tracked": 0.91,
+ "runtime_s": 228.3,
+== wu c_MW=20 20:15:23
+ "P_merge": 0.9516,
+ "P_merge_tracked": 0.9512,
+ "runtime_s": 318.0,
+== sawala c_MW=30 20:20:44
+ "P_merge": 0.9104,
+ "P_merge_tracked": 0.9104,
+ "runtime_s": 299.4,
+== wu c_MW=30 20:25:45
+ "P_merge": 0.9568,
+ "P_merge_tracked": 0.9564,
+ "runtime_s": 320.3,
+DONE 20:31:08
