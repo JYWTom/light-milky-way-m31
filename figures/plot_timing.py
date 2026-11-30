@@ -10,6 +10,7 @@ matplotlib.use('Agg')
 matplotlib.rcParams['pdf.fonttype'] = 42   # embed TrueType, not Type 3 (journal requirement)
 matplotlib.rcParams['ps.fonttype'] = 42
 import matplotlib.pyplot as plt
+import matplotlib.patheffects as pe
 import tracked as tk
 
 HERE = ROOT
@@ -40,7 +41,8 @@ for ax, preset, title in zip(axes, ('sawala', 'wu'), ('S25 proper motions', 'W26
         for j, mw in enumerate(MW):
             if np.isfinite(Z[i, j]):
                 ax.text((xe[j] + xe[j+1]) / 2, m31, f'{Z[i,j]:.2f}', ha='center', va='center', fontsize=6.5,
-                        color='white' if Z[i, j] < 0.55 else 'black')
+                        color='white' if Z[i, j] < 0.55 else 'black',
+                        path_effects=[pe.withStroke(linewidth=1.0, foreground='black' if Z[i, j] < 0.55 else 'white', alpha=0.45)])
     mwx = np.linspace(1, 12, 50)
     # LG mass = sum of parts: Sawala, Teeriaho & Johansson (2023): 3.2 (+1.2/-0.9) e12
     for M_LG, ls, lab in ((3.2, '-', r'$M_{\rm LG}=3.2$ (STJ23)'), (2.3, ':', None), (4.4, ':', None)):
@@ -50,7 +52,9 @@ for ax, preset, title in zip(axes, ('sawala', 'wu'), ('S25 proper motions', 'W26
     ax.plot(mwx, mta - SAT - mwx / 10, color='lime' if preset == 'sawala' else 'magenta', ls='--' if preset == 'sawala' else '-.',
             lw=1.2, label=rf'$M_{{\rm TA}}={mta:.1f}$ (this work)')
     ax.axhspan(0.7, 2.3, color='white', alpha=0.0)
-    ax.axhline(2.3, color='w', lw=0.6, ls='-.'); ax.text(11.8, 2.33, r'$M_{\rm M31}=2.3$ (STJ23)', ha='right', va='bottom', fontsize=6, color='w')
+    ax.axhline(2.3, color='w', lw=0.8, ls='-.', path_effects=[pe.Stroke(linewidth=1.8, foreground='black', alpha=0.7), pe.Normal()])
+    ax.text(11.8, 2.33, r'$M_{\rm M31}=2.3$ (STJ23)', ha='right', va='bottom', fontsize=6, color='w',
+            bbox=dict(boxstyle='round,pad=0.15', fc='black', ec='none', alpha=0.55))
     ax.set_xlim(1, 12); ax.set_ylim(0.75, 3.75)
     ax.set_xticks(MW); ax.set_title(title, fontsize=9)
     ax.set_xlabel(r'$M_{200}^{\rm MW}$ [$10^{11}\,M_\odot$]')
